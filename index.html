@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>doTERRA UA — Чисті Ефірні Олії</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .doterra-purple { color: #61398F; }
+        .bg-doterra { background-color: #61398F; }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 h-20 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tighter doterra-purple">doTERRA <span class="text-sm font-light text-gray-400 tracking-normal">Independent Advocate</span></div>
+            <nav class="hidden md:flex space-x-8 font-medium text-sm uppercase tracking-widest">
+                <a href="#products" class="hover:text-purple-700 transition">Масла</a>
+                <a href="#" class="hover:text-purple-700 transition">Про нас</a>
+                <a href="#" class="hover:text-purple-700 transition">Контакти</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <button class="bg-doterra text-white px-6 py-2 rounded-full text-sm font-semibold hover:bg-opacity-90 transition">Кошик</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative h-[80vh] flex items-center justify-center bg-[#f7f5f2]">
+        <div class="absolute inset-0 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&q=80&w=2000" 
+                 alt="Essential Oils" class="w-full h-full object-cover opacity-60">
+        </div>
+        <div class="relative text-center max-w-3xl px-4">
+            <span class="uppercase tracking-[0.3em] text-xs font-semibold doterra-purple mb-4 block">Природа у кожній краплі</span>
+            <h1 class="text-5xl md:text-7xl mb-6">Відчуйте силу чистих ефірних олій</h1>
+            <p class="text-lg text-gray-600 mb-8 font-light leading-relaxed">doTERRA пропонує найбільш перевірені та чисті ефірні олії у світі для вашого здоров'я та гармонії.</p>
+            <a href="#products" class="bg-doterra text-white px-10 py-4 rounded-sm text-sm uppercase tracking-widest hover:shadow-xl transition-all inline-block">Переглянути каталог</a>
+        </div>
+    </section>
+
+    <section id="products" class="max-w-7xl mx-auto py-24 px-4">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+            <div>
+                <h2 class="text-4xl mb-4">Наші бестселери</h2>
+                <div class="h-1 w-20 bg-doterra"></div>
+            </div>
+            <p class="text-gray-500 mt-4 md:mt-0 italic">Сертифіковані чисті олії терапевтичного класу (CPTG)</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
+            <div class="group">
+                <div class="aspect-[4/5] bg-gray-50 mb-6 flex items-center justify-center overflow-hidden rounded-xl border border-transparent group-hover:border-purple-100 transition-all">
+                    <img src="https://media.doterra.com/ua/uk_UA/p/lavender-oil.jpg" alt="Lavender" class="w-48 h-48 object-contain group-hover:scale-110 transition duration-500">
+                </div>
+                <h3 class="text-xl mb-2">Lavender / Лаванда</h3>
+                <p class="text-gray-500 text-sm mb-4 leading-relaxed">Заспокоєння, міцний сон та догляд за шкірою.</p>
+                <div class="flex justify-between items-center">
+                    <span class="text-lg font-bold doterra-purple">1 240 ₴</span>
+                    <button class="text-xs uppercase tracking-tighter border-b border-doterra pb-1 hover:text-purple-400 hover:border-purple-400 transition">Додати +</button>
+                </div>
+            </div>
+
+            <div class="group">
+                <div class="aspect-[4/5] bg-gray-50 mb-6 flex items-center justify-center overflow-hidden rounded-xl border border-transparent group-hover:border-purple-100 transition-all">
+                    <img src="https://media.doterra.com/ua/uk_UA/p/lemon-oil.jpg" alt="Lemon" class="w-48 h-48 object-contain group-hover:scale-110 transition duration-500">
+                </div>
+                <h3 class="text-xl mb-2">Lemon / Лимон</h3>
+                <p class="text-gray-500 text-sm mb-4 leading-relaxed">Енергія, детокс та природне очищення.</p>
+                <div class="flex justify-between items-center">
+                    <span class="text-lg font-bold doterra-purple">560 ₴</span>
+                    <button class="text-xs uppercase tracking-tighter border-b border-doterra pb-1 hover:text-purple-400 hover:border-purple-400 transition">Додати +</button>
+                </div>
+            </div>
+
+            <div class="group">
+                <div class="aspect-[4/5] bg-gray-50 mb-6 flex items-center justify-center overflow-hidden rounded-xl border border-transparent group-hover:border-purple-100 transition-all">
+                    <img src="https://media.doterra.com/ua/uk_UA/p/peppermint-oil.jpg" alt="Peppermint" class="w-48 h-48 object-contain group-hover:scale-110 transition duration-500">
+                </div>
+                <h3 class="text-xl mb-2">Peppermint / М'ята</h3>
+                <p class="text-gray-500 text-sm mb-4 leading-relaxed">Свіжість подиху та підтримка травлення.</p>
+                <div class="flex justify-between items-center">
+                    <span class="text-lg font-bold doterra-purple">1 080 ₴</span>
+                    <button class="text-xs uppercase tracking-tighter border-b border-doterra pb-1 hover:text-purple-400 hover:border-purple-400 transition">Додати +</button>
+                </div>
+            </div>
+
+            <div class="group">
+                <div class="aspect-[4/5] bg-gray-50 mb-6 flex items-center justify-center overflow-hidden rounded-xl border border-transparent group-hover:border-purple-100 transition-all">
+                    <img src="https://media.doterra.com/ua/uk_UA/p/on-guard-oil.jpg" alt="On Guard" class="w-48 h-48 object-contain group-hover:scale-110 transition duration-500">
+                </div>
+                <h3 class="text-xl mb-2">On Guard / На варті</h3>
+                <p class="text-gray-500 text-sm mb-4 leading-relaxed">Потужний захист вашого імунітету.</p>
+                <div class="flex justify-between items-center">
+                    <span class="text-lg font-bold doterra-purple">1 620 ₴</span>
+                    <button class="text-xs uppercase tracking-tighter border-b border-doterra pb-1 hover:text-purple-400 hover:border-purple-400 transition">Додати +</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#2A2A2A] text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-2">
+                <div class="text-2xl font-bold mb-6 tracking-tighter">doTERRA UA</div>
+                <p class="text-gray-400 max-w-sm font-light leading-loose">Ми прагнемо змінити світ по одній краплі, по одній людині, по одній спільноті за раз.</p>
+            </div>
+            <div>
+                <h4 class="font-semibold mb-6 uppercase text-xs tracking-[0.2em]">Меню</h4>
+                <ul class="space-y-4 text-gray-400 text-sm">
+                    <li><a href="#" class="hover:text-white transition">Продукція</a></li>
+                    <li><a href="#" class="hover:text-white transition">Наша місія</a></li>
+                    <li><a href="#" class="hover:text-white transition">Доставка</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-semibold mb-6 uppercase text-xs tracking-[0.2em]">Зв'язок</h4>
+                <ul class="space-y-4 text-gray-400 text-sm">
+                    <li>Instagram: @doterra_ua</li>
+                    <li>Telegram: @doterra_help</li>
+                    <li>Київ, Україна</li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-20 pt-8 border-t border-gray-800 text-center text-xs text-gray-500 uppercase tracking-widest">
+            &copy; 2024 doTERRA Independent Advocate. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
